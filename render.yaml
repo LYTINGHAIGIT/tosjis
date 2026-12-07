@@ -1,0 +1,42 @@
+databases:
+  - name: tosjis-db
+    plan: free
+    databaseName: tosjis
+    user: tosjis
+
+services:
+  - type: web
+    name: tosjis-car-rental
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /up
+    envVars:
+      - key: APP_NAME
+        value: TosJis
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_TIMEZONE
+        value: Asia/Phnom_Penh
+      - key: APP_KEY
+        generateValue: true
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: SESSION_DRIVER
+        value: file
+      - key: CACHE_STORE
+        value: file
+      - key: QUEUE_CONNECTION
+        value: sync
+      - key: DB_CONNECTION
+        value: pgsql
+      - key: DB_URL
+        fromDatabase:
+          name: tosjis-db
+          property: connectionString
+      - key: ADMIN_DEFAULT_EMAIL
+        value: admin@carrental.com
+      - key: ADMIN_DEFAULT_PASSWORD
+        value: admin123

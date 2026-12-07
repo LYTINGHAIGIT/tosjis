@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170" width="360" height="170">
+  <defs>
+    <linearGradient id="carBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B3B8C" />
+      <stop offset="100%" stop-color="#1D63DC" />
+    </linearGradient>
+    <linearGradient id="accentOrange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F25C19" />
+      <stop offset="100%" stop-color="#FF9800" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M55 44 H115 L105 49 H45 Z" fill="url(#accentOrange)" />
+  <path d="M35 55 H90 L82 59 H28 Z" fill="url(#carBlue)" opacity="0.85" />
+
+  
+  <path d="M95 66 C120 38, 165 26, 215 30 C248 33, 272 47, 292 52 C310 56, 322 63, 324 72 C325 78, 318 82, 308 82 H286 C284 68, 272 58, 258 58 C244 58, 232 68, 230 82 H152 C150 68, 138 58, 124 58 C110 58, 98 68, 96 82 H84 C78 82, 76 76, 82 71 Z" fill="url(#carBlue)" />
+  
+  
+  <path d="M142 54 C162 39, 198 35, 232 41 L252 54 Z" fill="#FFFFFF" />
+  <path d="M236 42 L254 54 L264 54 C252 46, 245 43, 236 42 Z" fill="url(#accentOrange)" />
+
+  
+  <circle cx="124" cy="80" r="14" fill="#0B3B8C" />
+  <circle cx="124" cy="80" r="7" fill="#FFFFFF" />
+  <circle cx="258" cy="80" r="14" fill="url(#accentOrange)" />
+  <circle cx="258" cy="80" r="7" fill="#FFFFFF" />
+
+  
+  <text x="180" y="132" text-anchor="middle" font-family="&#39;Kantumruy Pro&#39;, &#39;Khmer OS Muol Light&#39;, sans-serif" font-size="40" font-weight="800" fill="#0B3B8C">តោះជិះ</text>
+
+  
+  <text x="180" y="160" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="24" font-weight="800" font-style="italic" letter-spacing="1.5" fill="#F25C19">TosJis</text>
+</svg>
